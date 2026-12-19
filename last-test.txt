@@ -1,0 +1,327 @@
+Проверка стратегий: 2026-12-17 20:23:10
+HTTP, TLS 1.2, TLS 1.3 и ping по адресам автора; HTTP-ответ не гарантирует работу видео и голосовой связи.
+
+general  |  Discord: 12/12  ·  YouTube: 8/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 32 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 42 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 42 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 26 мс
+YouTubeWeb  HTTP:SSL/DNS  TLS1.2:SSL/DNS  TLS1.3:SSL/DNS  |  Ping: тайм-аут
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 54 мс
+YouTubeImage  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 42 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 60 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 43 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 32 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 37 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 31 мс
+CloudflareDNS1111  |  Ping: 30 мс
+CloudflareDNS1001  |  Ping: 30 мс
+GoogleDNS8888  |  Ping: 42 мс
+GoogleDNS8844  |  Ping: 40 мс
+
+general (ALT)  |  Discord: 12/12  ·  YouTube: 8/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 40 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 27 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 32 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 37 мс
+YouTubeWeb  HTTP:SSL/DNS  TLS1.2:SSL/DNS  TLS1.3:SSL/DNS  |  Ping: тайм-аут
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 37 мс
+YouTubeImage  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 46 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 85 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 47 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 36 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 50 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 26 мс
+CloudflareDNS1111  |  Ping: 29 мс
+CloudflareDNS1001  |  Ping: 29 мс
+GoogleDNS8888  |  Ping: 33 мс
+GoogleDNS8844  |  Ping: 36 мс
+
+general (ALT10)  |  Discord: 12/12  ·  YouTube: 5/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 27 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 26 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 28 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 25 мс
+YouTubeWeb  HTTP:ERROR  TLS1.2:SSL/DNS  TLS1.3:SSL/DNS  |  Ping: тайм-аут
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 37 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 37 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 33 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 34 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 37 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 47 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 25 мс
+CloudflareDNS1111  |  Ping: 52 мс
+CloudflareDNS1001  |  Ping: 52 мс
+GoogleDNS8888  |  Ping: 62 мс
+GoogleDNS8844  |  Ping: 59 мс
+
+general (ALT11)  |  Discord: 12/12  ·  YouTube: 11/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 51 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 36 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 64 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 46 мс
+YouTubeWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: тайм-аут
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 66 мс
+YouTubeImage  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 55 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 49 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 59 мс
+GoogleGstatic  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 62 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 39 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 63 мс
+CloudflareDNS1111  |  Ping: 46 мс
+CloudflareDNS1001  |  Ping: 46 мс
+GoogleDNS8888  |  Ping: 53 мс
+GoogleDNS8844  |  Ping: 53 мс
+
+general (ALT12)  |  Discord: 12/12  ·  YouTube: 8/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 44 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 25 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 30 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 26 мс
+YouTubeWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:ERROR  |  Ping: тайм-аут
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 53 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 70 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 60 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 32 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 58 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 32 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 33 мс
+CloudflareDNS1111  |  Ping: 26 мс
+CloudflareDNS1001  |  Ping: 26 мс
+GoogleDNS8888  |  Ping: 35 мс
+GoogleDNS8844  |  Ping: 34 мс
+
+general (ALT13)  |  Discord: 12/12  ·  YouTube: 7/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 46 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 47 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 67 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 53 мс
+YouTubeWeb  HTTP:ERROR  TLS1.2:OK (HTTP 200)  TLS1.3:ERROR  |  Ping: 50 мс
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 55 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 45 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 60 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 55 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 55 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 28 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 29 мс
+CloudflareDNS1111  |  Ping: 39 мс
+CloudflareDNS1001  |  Ping: 39 мс
+GoogleDNS8888  |  Ping: 47 мс
+GoogleDNS8844  |  Ping: 47 мс
+
+general (ALT14)  |  Discord: 12/12  ·  YouTube: 11/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 64 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 60 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 27 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 47 мс
+YouTubeWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 47 мс
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 67 мс
+YouTubeImage  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 33 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 33 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: тайм-аут
+GoogleGstatic  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 46 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 47 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 55 мс
+CloudflareDNS1111  |  Ping: 25 мс
+CloudflareDNS1001  |  Ping: 26 мс
+GoogleDNS8888  |  Ping: 35 мс
+GoogleDNS8844  |  Ping: 34 мс
+
+general (ALT2)  |  Discord: 12/12  ·  YouTube: 5/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 28 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 38 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 27 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 30 мс
+YouTubeWeb  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 32 мс
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 48 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 38 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 54 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 40 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 33 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 34 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 36 мс
+CloudflareDNS1111  |  Ping: 25 мс
+CloudflareDNS1001  |  Ping: 26 мс
+GoogleDNS8888  |  Ping: 33 мс
+GoogleDNS8844  |  Ping: 33 мс
+
+general (ALT3)  |  Discord: 12/12  ·  YouTube: 5/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 25 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 35 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 48 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 39 мс
+YouTubeWeb  HTTP:SSL/DNS  TLS1.2:SSL/DNS  TLS1.3:SSL/DNS  |  Ping: 41 мс
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 37 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 51 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 53 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 32 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 39 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 25 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 34 мс
+CloudflareDNS1111  |  Ping: 28 мс
+CloudflareDNS1001  |  Ping: 30 мс
+GoogleDNS8888  |  Ping: 37 мс
+GoogleDNS8844  |  Ping: 38 мс
+
+general (ALT4)  |  Discord: 12/12  ·  YouTube: 8/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 57 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 53 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 30 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 27 мс
+YouTubeWeb  HTTP:SSL/DNS  TLS1.2:SSL/DNS  TLS1.3:ERROR  |  Ping: тайм-аут
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 65 мс
+YouTubeImage  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 38 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 68 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 66 мс
+GoogleGstatic  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 35 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 49 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 42 мс
+CloudflareDNS1111  |  Ping: 40 мс
+CloudflareDNS1001  |  Ping: 40 мс
+GoogleDNS8888  |  Ping: 48 мс
+GoogleDNS8844  |  Ping: 46 мс
+
+general (ALT5)  |  Discord: 11/12  ·  YouTube: 7/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:ERROR  TLS1.3:OK (HTTP 200)  |  Ping: 53 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 59 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 75 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 48 мс
+YouTubeWeb  HTTP:SSL/DNS  TLS1.2:SSL/DNS  TLS1.3:SSL/DNS  |  Ping: 69 мс
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 59 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 44 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 72 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 77 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 53 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 45 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 47 мс
+CloudflareDNS1111  |  Ping: 47 мс
+CloudflareDNS1001  |  Ping: 48 мс
+GoogleDNS8888  |  Ping: 55 мс
+GoogleDNS8844  |  Ping: 56 мс
+
+general (ALT6)  |  Discord: 12/12  ·  YouTube: 5/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 41 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 27 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 42 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 33 мс
+YouTubeWeb  HTTP:SSL/DNS  TLS1.2:SSL/DNS  TLS1.3:SSL/DNS  |  Ping: 39 мс
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 55 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 63 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 75 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 52 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 65 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 34 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 55 мс
+CloudflareDNS1111  |  Ping: 36 мс
+CloudflareDNS1001  |  Ping: 36 мс
+GoogleDNS8888  |  Ping: 44 мс
+GoogleDNS8844  |  Ping: 44 мс
+
+general (ALT7)  |  Discord: 12/12  ·  YouTube: 5/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 26 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 62 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:OK (HTTP 403)  |  Ping: 66 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 55 мс
+YouTubeWeb  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 58 мс
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 81 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 58 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 120 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 66 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 60 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 56 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 54 мс
+CloudflareDNS1111  |  Ping: 55 мс
+CloudflareDNS1001  |  Ping: 52 мс
+GoogleDNS8888  |  Ping: 62 мс
+GoogleDNS8844  |  Ping: 59 мс
+
+general (ALT8)  |  Discord: 6/12  ·  YouTube: 4/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 26 мс
+DiscordGateway  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 29 мс
+DiscordCDN  HTTP:OK (HTTP 403)  TLS1.2:OK (HTTP 403)  TLS1.3:ERROR  |  Ping: 35 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 43 мс
+YouTubeWeb  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 35 мс
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:ERROR  |  Ping: 40 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 33 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 58 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 49 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 33 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 40 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 28 мс
+CloudflareDNS1111  |  Ping: 35 мс
+CloudflareDNS1001  |  Ping: 38 мс
+GoogleDNS8888  |  Ping: 46 мс
+GoogleDNS8844  |  Ping: 45 мс
+
+general (ALT9)  |  Discord: 4/12  ·  YouTube: 5/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:ERROR  TLS1.2:OK (HTTP 200)  TLS1.3:ERROR  |  Ping: 50 мс
+DiscordGateway  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 26 мс
+DiscordCDN  HTTP:ERROR  TLS1.2:OK (HTTP 403)  TLS1.3:ERROR  |  Ping: 27 мс
+DiscordUpdates  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 30 мс
+YouTubeWeb  HTTP:ERROR  TLS1.2:OK (HTTP 200)  TLS1.3:ERROR  |  Ping: 31 мс
+YouTubeShort  HTTP:ERROR  TLS1.2:OK (HTTP 303)  TLS1.3:ERROR  |  Ping: 64 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 58 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 90 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 58 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 59 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 83 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 44 мс
+CloudflareDNS1111  |  Ping: 65 мс
+CloudflareDNS1001  |  Ping: 65 мс
+GoogleDNS8888  |  Ping: 75 мс
+GoogleDNS8844  |  Ping: 72 мс
+
+general (EXP)  |  Discord: 0/12  ·  YouTube: 5/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 26 мс
+DiscordGateway  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 31 мс
+DiscordCDN  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 29 мс
+DiscordUpdates  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 31 мс
+YouTubeWeb  HTTP:ERROR  TLS1.2:OK (HTTP 200)  TLS1.3:ERROR  |  Ping: 34 мс
+YouTubeShort  HTTP:ERROR  TLS1.2:OK (HTTP 303)  TLS1.3:ERROR  |  Ping: 61 мс
+YouTubeImage  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 37 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 71 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 36 мс
+GoogleGstatic  HTTP:ERROR  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 64 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 30 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 40 мс
+CloudflareDNS1111  |  Ping: 28 мс
+CloudflareDNS1001  |  Ping: 28 мс
+GoogleDNS8888  |  Ping: 37 мс
+GoogleDNS8844  |  Ping: 37 мс
+
+general (FAKE TLS AUTO ALT)  |  Discord: 0/12  ·  YouTube: 11/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 28 мс
+DiscordGateway  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 28 мс
+DiscordCDN  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 27 мс
+DiscordUpdates  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 27 мс
+YouTubeWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 34 мс
+YouTubeShort  HTTP:OK (HTTP 303)  TLS1.2:OK (HTTP 303)  TLS1.3:OK (HTTP 303)  |  Ping: 39 мс
+YouTubeImage  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 31 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 54 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 36 мс
+GoogleGstatic  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 35 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 34 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 26 мс
+CloudflareDNS1111  |  Ping: 29 мс
+CloudflareDNS1001  |  Ping: 29 мс
+GoogleDNS8888  |  Ping: 36 мс
+GoogleDNS8844  |  Ping: 37 мс
+
+general (FAKE TLS AUTO ALT2)  |  Discord: 1/12  ·  YouTube: 5/12  ·  подробнее в last-test.txt
+DiscordMain  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 27 мс
+DiscordGateway  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 27 мс
+DiscordCDN  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 39 мс
+DiscordUpdates  HTTP:OK (HTTP 404)  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 27 мс
+YouTubeWeb  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 36 мс
+YouTubeShort  HTTP:ERROR  TLS1.2:ERROR  TLS1.3:ERROR  |  Ping: 53 мс
+YouTubeImage  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 34 мс
+YouTubeVideoRedirect  HTTP:UNSUP  TLS1.2:OK (HTTP 404)  TLS1.3:OK (HTTP 404)  |  Ping: 53 мс
+GoogleMain  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 32 мс
+GoogleGstatic  HTTP:OK (HTTP 404)  TLS1.2:OK (HTTP 404)  TLS1.3:ERROR  |  Ping: 41 мс
+CloudflareWeb  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 29 мс
+CloudflareCDN  HTTP:OK (HTTP 200)  TLS1.2:OK (HTTP 200)  TLS1.3:OK (HTTP 200)  |  Ping: 32 мс
+CloudflareDNS1111  |  Ping: 44 мс
+CloudflareDNS1001  |  Ping: 44 мс
+GoogleDNS8888  |  Ping: 52 мс
+GoogleDNS8844  |  Ping: 52 мс
+
