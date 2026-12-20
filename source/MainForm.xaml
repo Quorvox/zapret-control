@@ -1,0 +1,77 @@
+<Window x:Class="ZapretControl.MainForm" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:local="clr-namespace:ZapretControl" Title="Zapret Control" Width="1150" Height="790" MinWidth="940" MinHeight="585" WindowStartupLocation="CenterScreen" WindowStyle="None" Icon="Assets/Zapret.ico" Background="{DynamicResource Canvas}" Foreground="{DynamicResource Text}" FontFamily="Segoe UI" FontSize="14" TextOptions.TextFormattingMode="Display" UseLayoutRounding="True">
+ <WindowChrome.WindowChrome>
+   <WindowChrome CaptionHeight="35" ResizeBorderThickness="6" GlassFrameThickness="0" CornerRadius="0" UseAeroCaptionButtons="False"/>
+ </WindowChrome.WindowChrome>
+ <Grid x:Name="Frame" Background="{DynamicResource Canvas}">
+   <Grid.ColumnDefinitions><ColumnDefinition Width="222"/><ColumnDefinition/></Grid.ColumnDefinitions>
+   <Border BorderBrush="{DynamicResource Line}" BorderThickness="0,0,1,0" Background="{DynamicResource Sidebar}">
+    <Grid Margin="15,0">
+      <Grid.RowDefinitions><RowDefinition Height="96"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+      <StackPanel Orientation="Horizontal" Margin="7,0,0,0" VerticalAlignment="Center">
+        <Image Source="Assets/Logo.png" Width="39" Height="39" RenderOptions.BitmapScalingMode="HighQuality"/>
+        <TextBlock Margin="10,0,0,2" FontSize="19" VerticalAlignment="Center" FontWeight="SemiBold">Zapret <Run Foreground="{DynamicResource Muted}" FontWeight="Normal">Control</Run></TextBlock>
+      </StackPanel>
+      <StackPanel Grid.Row="1">
+        <RadioButton x:Name="HomeNav" Style="{StaticResource Nav}" Content="Обзор" Tag="&#xE80F;"/>
+        <RadioButton x:Name="TelegramNav" Style="{StaticResource Nav}" Content="Telegram" Tag="&#xE724;"/>
+        <RadioButton x:Name="OptionNav" Style="{StaticResource Nav}" Content="Настройки" Tag="&#xE713;"/>
+        <RadioButton x:Name="ListNav" Style="{StaticResource Nav}" Content="Мои списки" Tag="&#xE8FD;"/>
+        <RadioButton x:Name="ToolNav" Style="{StaticResource Nav}" Content="Инструменты" Tag="&#xE90F;"/>
+      </StackPanel>
+      <StackPanel Grid.Row="3" Margin="1,0,1,23">
+        <Grid Margin="9,0,3,21">
+          <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition/><ColumnDefinition Width="28"/></Grid.ColumnDefinitions>
+          <Border Background="{DynamicResource Tag}" CornerRadius="10" Width="37" Height="37">
+            <TextBlock Style="{StaticResource Glyph}" Text="&#xE83D;" FontSize="19" Foreground="{DynamicResource Muted}" HorizontalAlignment="Center"/>
+          </Border>
+          <StackPanel Grid.Column="1" Margin="11,0,0,0">
+            <TextBlock Name="VersionLabel" FontWeight="SemiBold" Text="Zapret" FontSize="14"/>
+            <TextBlock x:Name="Access" Foreground="{DynamicResource Dim}" FontSize="12" Margin="0,2,0,0"/>
+          </StackPanel>
+          <Button Grid.Column="2" x:Name="QuickUpdate" Style="{StaticResource Bare}" FontFamily="{StaticResource Icons}" FontSize="16" Height="30" Content="&#xE72C;" AutomationProperties.Name="Обновить Zapret" ToolTip="Обновить Zapret"/>
+        </Grid>
+        <Border Style="{StaticResource SegmentBar}">
+          <UniformGrid Columns="2">
+            <RadioButton x:Name="Dark" Style="{StaticResource Segment}" Padding="0" AutomationProperties.Name="Тёмная тема">
+              <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Glyph}" FontSize="15" Text="&#xE708;" Margin="0,0,6,0"/><TextBlock Text="Тёмная"/></StackPanel>
+            </RadioButton>
+            <RadioButton x:Name="Light" Style="{StaticResource Segment}" Padding="0" AutomationProperties.Name="Светлая тема">
+              <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Glyph}" FontSize="15" Text="&#xE706;" Margin="0,0,6,0"/><TextBlock Text="Светлая"/></StackPanel>
+            </RadioButton>
+          </UniformGrid>
+        </Border>
+      </StackPanel>
+    </Grid>
+   </Border>
+   <Grid Grid.Column="1" Margin="32,0,32,25">
+     <Grid.RowDefinitions><RowDefinition Height="90"/><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+     <DockPanel Margin="0,22,0,0">
+       <Button DockPanel.Dock="Right" Style="{StaticResource Bare}" Name="Report" Click="OpenReport" Height="30" FontSize="13" FontWeight="Normal" ToolTip="Открыть файл последней проверки">
+         <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Glyph}" Text="&#xE9D9;" Margin="0,0,8,0" FontSize="15"/><TextBlock Name="ReportTitle"/><TextBlock Style="{StaticResource Glyph}" Text="&#xE8A7;" Margin="8,0,0,0" FontSize="12"/></StackPanel>
+       </Button>
+       <TextBlock Name="Heading" Text="Обзор" VerticalAlignment="Center" FontWeight="SemiBold" FontSize="28" Margin="0,0,0,5"/>
+     </DockPanel>
+     <Border Name="Message" Visibility="Collapsed" Grid.Row="1" Style="{StaticResource Card}" CornerRadius="10" Margin="0,0,0,14" Padding="12,7">
+       <DockPanel>
+         <Button DockPanel.Dock="Right" Style="{StaticResource Bare}" Width="27" Height="27" Click="Dismiss" FontFamily="{StaticResource Icons}" Content="&#xE711;" FontSize="12" AutomationProperties.Name="Закрыть уведомление"/>
+         <TextBlock Text="&#xE946;" Name="MessageIcon" Style="{StaticResource Glyph}" Margin="2,0,10,0"/>
+         <TextBlock Name="MessageText" FontSize="13" VerticalAlignment="Center" TextWrapping="Wrap" MaxHeight="76" TextTrimming="CharacterEllipsis"/>
+       </DockPanel>
+     </Border>
+     <Grid Grid.Row="2">
+       <local:Dashboard x:Name="Home"/>
+       <local:TelegramView x:Name="Telegram" Visibility="Collapsed"/>
+       <local:SettingsView x:Name="Options" Visibility="Collapsed"/>
+       <local:ListsView x:Name="Lists" Visibility="Collapsed"/>
+       <local:ToolsView x:Name="Tools" Visibility="Collapsed"/>
+     </Grid>
+   </Grid>
+   <StackPanel Grid.Column="1" HorizontalAlignment="Right" VerticalAlignment="Top" Orientation="Horizontal" WindowChrome.IsHitTestVisibleInChrome="True">
+     <Button Style="{StaticResource Caption}" Content="&#xE921;" Click="OnMinimize" AutomationProperties.Name="Свернуть"/>
+     <Button Style="{StaticResource Caption}" Name="MaximizeButton" Content="&#xE922;" Click="OnMaximize" AutomationProperties.Name="Развернуть или восстановить"/>
+     <Button Style="{StaticResource Caption}" Content="&#xE8BB;" Click="OnClose" AutomationProperties.Name="Закрыть"/>
+   </StackPanel>
+   <local:ProbeDialog x:Name="Picker" Grid.ColumnSpan="2" Visibility="Collapsed"/>
+ </Grid>
+</Window>

@@ -1,0 +1,48 @@
+<UserControl x:Class="ZapretControl.ToolsView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Foreground="{DynamicResource Text}">
+ <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Margin="-12" Padding="12">
+  <StackPanel>
+   <ContentControl Style="{StaticResource Surface}">
+    <StackPanel Margin="22,20">
+     <DockPanel>
+      <Button Name="Update" Style="{StaticResource Action}" DockPanel.Dock="Right" Margin="15,0,0,0" MinWidth="145">
+       <StackPanel Orientation="Horizontal"><TextBlock Style="{StaticResource Glyph}" Text="&#xE72C;" Margin="0,0,9,0"/><TextBlock Name="UpdateLabel" Text="Обновить"/></StackPanel>
+      </Button>
+      <Button DockPanel.Dock="Right" Name="GuideButton" Content="Инструкция" ToolTip="Открыть руководство в браузере (F1)" Margin="10,0,0,0"/>
+      <StackPanel>
+       <TextBlock Name="Build" Style="{StaticResource Title}" Text="Zapret"/>
+       <TextBlock Style="{StaticResource Note}" Margin="0,5,0,0" Text="Источник на GitHub - Flowseal / zapret-discord-youtube"/>
+      </StackPanel>
+     </DockPanel>
+     <TextBlock Style="{StaticResource Note}" Name="Status" Margin="0,14,0,0" Text="Обновляется только Zapret. Настройки и личные списки сохраняются."/>
+     <ProgressBar Name="Bar" Height="4" IsIndeterminate="True" Margin="0,13,0,0" Visibility="Collapsed" Foreground="{DynamicResource Accent}" Background="{DynamicResource Track}"/>
+    </StackPanel>
+   </ContentControl>
+   <ContentControl Style="{StaticResource Surface}" Margin="0,16,0,0">
+    <StackPanel Margin="22,19,22,21">
+     <TextBlock Style="{StaticResource Title}" Text="Если обновление не удалось"/>
+     <TextBlock Style="{StaticResource Note}" Margin="0,10,0,0" Text="1. Останови стратегию, проверку и отдельную службу Zapret, если она работает."/>
+     <TextBlock Style="{StaticResource Note}" Margin="0,5,0,0" Text="2. Открой релизы Flowseal. Скачай zapret-discord-youtube-2.x.x.zip из раздела Assets. Архив Source code не подходит."/>
+     <TextBlock Style="{StaticResource Note}" Margin="0,5,0,0" Text="3. Нажми «Установить из ZIP» и выбери архив без распаковки. Для версии 2.0.0 проверка доступна офлайн. Для нового выпуска нужен доступ к API GitHub."/>
+     <TextBlock Style="{StaticResource Note}" Margin="0,5,0,0" Text="4. Сверь версию вверху. Прошлая установка хранится в папке backup с датой. При ошибке сверки скачай ZIP заново."/>
+     <WrapPanel Margin="0,15,0,0">
+      <Button Content="Релизы на GitHub" Name="Releases" Margin="0,0,10,0"/>
+      <Button Content="Установить из ZIP" Name="Import" Margin="0,0,10,0"/>
+      <Button Content="Папка данных" Name="Folder"/>
+     </WrapPanel>
+    </StackPanel>
+   </ContentControl>
+   <ContentControl Style="{StaticResource Surface}" Margin="0,16,0,0">
+    <StackPanel Margin="22,18,22,20">
+      <DockPanel>
+       <Button DockPanel.Dock="Right" Content="Открыть service.bat" Name="Service" Margin="12,0,0,0"/>
+       <StackPanel><TextBlock Style="{StaticResource Title}" Text="Служба и диагностика"/>
+        <TextBlock Style="{StaticResource Note}" Margin="0,6,0,0" Text="Меню автора для управления службой Windows, IPSet и hosts. Служба работает независимо от приложения."/>
+       </StackPanel>
+      </DockPanel>
+      <TextBlock Style="{StaticResource Note}" Margin="0,12,0,0" Text="Запуск стратегии может включить TCP timestamps в Windows. При закрытии приложения запущенная им стратегия останавливается."/>
+    </StackPanel>
+   </ContentControl>
+   <TextBlock Style="{StaticResource Note}" Margin="2,16,0,0" Text="Zapret Control 2.2.0   ·   Для обновления оболочки закрой её и замени сам EXE."/>
+  </StackPanel>
+ </ScrollViewer>
+</UserControl>

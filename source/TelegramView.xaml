@@ -1,0 +1,59 @@
+<UserControl x:Class="ZapretControl.TelegramView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Foreground="{DynamicResource Text}">
+ <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Margin="-12" Padding="12">
+  <StackPanel>
+    <ContentControl Style="{StaticResource Surface}">
+      <Grid Margin="24,22,24,24">
+        <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <DockPanel>
+          <Border DockPanel.Dock="Right" VerticalAlignment="Center" CornerRadius="10" Background="{DynamicResource Inset}" Padding="13,8">
+            <StackPanel Orientation="Horizontal"><Ellipse Name="Dot" Width="8" Height="8" Fill="{DynamicResource Dim}" Margin="0,0,9,0"/><TextBlock Name="State" FontWeight="SemiBold" Text="Не установлен"/></StackPanel>
+          </Border>
+          <Border DockPanel.Dock="Left" Width="48" Height="48" Background="#259FDB" CornerRadius="24" Margin="0,0,14,0">
+            <Viewbox Width="29" Margin="-2,1,1,0">
+             <Path Fill="White" Data="M 1,11 L 25,1 Q 28,0 27,4 L 23,23 Q 22,26 19,24 L 11,18 Q 10,17 11,16 L 21,7 Q 22,5 20,6 L 8,14 Q 7,15 5,14 L 1,13 Q -1,12 1,11 Z"/>
+            </Viewbox>
+          </Border>
+          <StackPanel VerticalAlignment="Center">
+           <TextBlock Text="Локальный прокси" Style="{StaticResource Title}" FontSize="21"/>
+           <TextBlock Text="TgWsProxy 1.12.0   ·   127.0.0.1:1443" Style="{StaticResource Note}" Margin="0,3,0,0"/>
+          </StackPanel>
+        </DockPanel>
+        <TextBlock Grid.Row="1" Name="Details" TextWrapping="Wrap" Style="{StaticResource Note}" Margin="0,20,0,17"/>
+        <WrapPanel Grid.Row="2">
+          <Button Name="Power" Content="Установить и запустить" Style="{StaticResource Action}" MinWidth="170" Margin="0,0,10,0"/>
+          <Button Name="Connect" Content="Подключить Telegram" Margin="0,0,10,0"/>
+          <Button Name="Source" Style="{StaticResource Bare}" Content="Источник на GitHub" FontSize="13"/>
+        </WrapPanel>
+      </Grid>
+    </ContentControl>
+    <ContentControl Style="{StaticResource Surface}" Margin="0,18,0,0">
+      <StackPanel Margin="24,11">
+        <DockPanel Margin="0,10,0,18">
+          <CheckBox DockPanel.Dock="Right" Name="Together" ToolTip="Запускать прокси вместе с выбранной стратегией" AutomationProperties.Name="Запускать прокси вместе с Zapret" Style="{StaticResource Switch}"/>
+          <StackPanel>
+            <TextBlock Style="{StaticResource Title}" FontSize="16" Text="Запускать прокси вместе с Zapret"/>
+            <TextBlock Style="{StaticResource Note}" Margin="0,4,0,0" Text="При остановке стратегии закроется и запущенный с ней прокси."/>
+          </StackPanel>
+        </DockPanel>
+        <Border Background="{DynamicResource Line}" Height="1"/>
+        <DockPanel Margin="0,17,0,10">
+          <CheckBox DockPanel.Dock="Right" Name="OpenApp" AutomationProperties.Name="Открывать Telegram при запуске прокси" Style="{StaticResource Switch}"/>
+          <StackPanel>
+            <TextBlock Style="{StaticResource Title}" FontSize="16" Text="Открывать Telegram при запуске прокси"/>
+            <TextBlock Style="{StaticResource Note}" Margin="0,4,0,0" Text="Откроется приложение, назначенное для ссылок tg:// в Windows."/>
+          </StackPanel>
+        </DockPanel>
+      </StackPanel>
+    </ContentControl>
+    <ContentControl Style="{StaticResource Surface}" Margin="0,18,0,0">
+      <StackPanel Margin="24,20,24,21">
+        <TextBlock Style="{StaticResource Title}" Text="Первое подключение"/>
+        <TextBlock Style="{StaticResource Note}" Margin="0,13,0,0" Text="1. Установи и запусти прокси. Когда статус сменится на «Запущен», нажми «Подключить Telegram»."/>
+        <TextBlock Style="{StaticResource Note}" Margin="0,7,0,0" Text="2. Подтверди подключение в Telegram. Для совместного запуска включи переключатель выше."/>
+        <TextBlock Style="{StaticResource Note}" Margin="0,7,0,0" Text="3. Если отключишь прокси, отключи его и в клиенте. Иначе Telegram может ждать соединения."/>
+        <TextBlock Style="{StaticResource Note}" Margin="0,13,0,0" Foreground="{DynamicResource Dim}" Text="Закрытие Zapret Control останавливает его прокси. Сам Telegram останется открытым."/>
+      </StackPanel>
+    </ContentControl>
+  </StackPanel>
+ </ScrollViewer>
+</UserControl>

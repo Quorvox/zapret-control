@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+ <defs>
+  <linearGradient id="plate" x1="0" x2="0.35" y1="0" y2="1"><stop stop-color="#34373D"/><stop offset="1" stop-color="#0B0C10"/></linearGradient>
+  <linearGradient id="volt" x1="0" x2="0.25" y1="0" y2="1"><stop stop-color="#EDFF85"/><stop offset=".46" stop-color="#D2FF22"/><stop offset="1" stop-color="#AFF409"/></linearGradient>
+ </defs>
+ <rect x="3" y="3" width="122" height="122" rx="31" fill="url(#plate)" stroke="#464950" stroke-width="2"/>
+ <path fill="url(#volt)" d="M37 29 L109 29 L103 44 L57 81 L100 77 L90 98 L17 98 L24 82 L70 46 L27 50 Z"/>
+ <path fill="#749C00" opacity=".6" d="M70 46 L92 44 L52 60 Z M57 81 L34 84 L75 66 Z"/>
+</svg>

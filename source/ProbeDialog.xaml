@@ -1,0 +1,31 @@
+<UserControl x:Class="ZapretControl.ProbeDialog" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Foreground="{DynamicResource Text}" Background="#9807090E" KeyboardNavigation.TabNavigation="Cycle">
+ <Border Style="{StaticResource Card}" Width="510" VerticalAlignment="Center" Padding="23,20" MaxHeight="540">
+  <Grid>
+   <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <TextBlock Style="{StaticResource Title}" Text="Проверка стратегий" FontSize="23"/>
+   <Border Grid.Row="1" Style="{StaticResource SegmentBar}" Margin="0,15,0,15">
+    <UniformGrid Columns="2">
+     <RadioButton Style="{StaticResource Segment}" Name="All" Content="Все стратегии" IsChecked="True"/>
+     <RadioButton Style="{StaticResource Segment}" Name="One" Content="Только выбранная"/>
+    </UniformGrid>
+   </Border>
+   <ListBox Name="Servers" Grid.Row="2" Background="{DynamicResource Inset}" BorderBrush="{DynamicResource Line}" BorderThickness="1" Padding="4" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto" AutomationProperties.Name="Сервер проверки">
+    <ListBox.ItemContainerStyle><Style TargetType="ListBoxItem">
+      <Setter Property="Foreground" Value="{DynamicResource Text}"/><Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem">
+        <Border Name="B" Background="Transparent" Padding="12,8" CornerRadius="7"><ContentPresenter/></Border>
+        <ControlTemplate.Triggers>
+          <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="B" Property="Background" Value="{DynamicResource Hover}"/></Trigger>
+          <Trigger Property="IsSelected" Value="True"><Setter TargetName="B" Property="Background" Value="{DynamicResource Highlight}"/><Setter Property="Foreground" Value="{DynamicResource AccentText}"/></Trigger>
+        </ControlTemplate.Triggers>
+      </ControlTemplate></Setter.Value></Setter>
+    </Style></ListBox.ItemContainerStyle>
+   </ListBox>
+   <TextBlock Grid.Row="3" Style="{StaticResource Note}" Margin="0,12,0,16" Text="Выбери сервер или группу. Проверка может прервать соединение и заменит предыдущий отчёт. Ответ сервера не гарантирует работу видео и голоса."/>
+   <StackPanel Grid.Row="4" Orientation="Horizontal" HorizontalAlignment="Right">
+    <Button Name="Cancel" Content="Назад" Width="100" Margin="0,0,10,0"/>
+    <Button Name="Go" Style="{StaticResource Action}" Content="Начать проверку" Width="175"/>
+   </StackPanel>
+  </Grid>
+ </Border>
+</UserControl>

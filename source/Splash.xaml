@@ -1,0 +1,21 @@
+<Window x:Class="ZapretControl.Splash" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:local="clr-namespace:ZapretControl" Title="Zapret Control" Width="470" Height="268" ResizeMode="NoResize" WindowStyle="None" AllowsTransparency="True" WindowStartupLocation="CenterScreen" Background="Transparent" Icon="Assets/Zapret.ico" FontFamily="Segoe UI" Foreground="{DynamicResource Text}">
+  <Border Style="{StaticResource Card}" Margin="12" Effect="{DynamicResource SoftShadow}">
+    <Grid>
+      <local:Waves Ink="{DynamicResource Wave}" Opacity=".45"/>
+      <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <Image Source="Assets/Logo.png" Width="78" RenderOptions.BitmapScalingMode="HighQuality"/>
+        <TextBlock Text="Zapret Control" FontWeight="SemiBold" HorizontalAlignment="Center" FontSize="26" Margin="0,9,0,20"/>
+        <Border Background="{DynamicResource Track}" Width="168" Height="4" CornerRadius="2" ClipToBounds="True">
+          <Border Background="{DynamicResource Accent}" CornerRadius="2" Width="70" HorizontalAlignment="Left">
+            <Border.RenderTransform><TranslateTransform x:Name="Move" X="-40"/></Border.RenderTransform>
+            <Border.Triggers><EventTrigger RoutedEvent="Loaded"><BeginStoryboard><Storyboard>
+              <DoubleAnimation Storyboard.TargetName="Move" Storyboard.TargetProperty="X" From="-40" To="140" Duration="0:0:0.85" AutoReverse="True" RepeatBehavior="Forever"/>
+            </Storyboard></BeginStoryboard></EventTrigger></Border.Triggers>
+          </Border>
+        </Border>
+        <TextBlock Text="Загрузка стратегий…" Style="{StaticResource Note}" HorizontalAlignment="Center" Margin="0,10,0,0"/>
+      </StackPanel>
+    </Grid>
+  </Border>
+</Window>
